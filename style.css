@@ -1,0 +1,46 @@
+body{
+  margin:0;
+  background:#0b0f1a;
+  color:white;
+  font-family:Arial;
+}
+
+header{
+  background:#111;
+  padding:15px;
+  text-align:center;
+  color:gold;
+}
+
+.container{
+  display:flex;
+  gap:20px;
+  padding:20px;
+}
+
+#chart{
+  width:65%;
+  height:70vh;
+  border:1px solid #333;
+}
+
+.panel{
+  width:35%;
+  background:#111827;
+  padding:20px;
+  border-radius:10px;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  background:gold;
+  border:none;
+  margin-top:10px;
+}
+
+.box{
+  background:#1f2937;
+  padding:10px;
+  margin-top:15px;
+}
